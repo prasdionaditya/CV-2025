@@ -43,3 +43,24 @@ h1, h2 {
 .contact {
     text-align: center;
 }
+
+.section {
+    transition: transform 0.3s ease;
+}
+.section:hover {
+    transform: scale(1.05);
+}
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-section form {
+    width: 100%;
+    max-width: 600px;
+}
+.contact-section textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+}

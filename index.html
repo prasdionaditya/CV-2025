@@ -27,7 +27,7 @@
         
                 <div class="section">
                     <h2>👤 Profile</h2>
-                    <p>Hey there! I'm Dion. An undergraduate Computer Science student who is trying to explore in technology world! 🚀</p>
+                    <p>Hey there! I'm Dion. An undergraduate Computer Science student exploring in programming world! 🚀</p>
                 </div>
         
                 <div class="section">
@@ -69,5 +69,40 @@
                 </div>
             </div>
         </div>
+        <div class="contact-section">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea>
+                <button type="button" onclick="sendMessage()">Send</button>
+            </form>
+        </div>
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                function makeResponsive() {
+                    const sections = document.querySelectorAll('.section');
+                    sections.forEach(section => {
+                        section.style.width = '100%';
+                        section.style.boxSizing = 'border-box';
+                        section.style.padding = '10px';
+                    });
+                }
+
+                makeResponsive();
+                window.addEventListener('resize', makeResponsive);
+            });
+
+            function sendMessage() {
+                const message = document.getElementById('message').value;
+                if (message) {
+                    const phoneNumber = '+6281240843530'; // Replace with your phone number
+                    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappUrl, '_blank');
+                    document.getElementById('contactForm').reset();
+                } else {
+                    alert('Please enter a message.');
+                }
+            }
+        </script>
     </body>
 </html>
