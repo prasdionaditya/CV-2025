@@ -70,11 +70,12 @@
             </div>
         </div>
         <div class="contact-section">
-            <h2>Contact Me</h2>
+            <h2>Hit me up!</h2>
             <form id="contactForm">
-                <label for="message">Your Message:</label>
+                <label for="message">What's in your mind?:</label>
                 <textarea id="message" name="message" rows="4" cols="50"></textarea>
                 <button type="button" onclick="sendMessage()">Send</button>
+                <div class = "spinner" id = spinner"></div>
             </form>
         </div>
         <script>
@@ -94,13 +95,16 @@
 
             function sendMessage() {
                 const message = document.getElementById('message').value;
+                const spinner = document.getElementById('spinner');
                 if (message) {
-                    const phoneNumber = '+6281240843530'; // Replace with your phone number
+                    spinner.style.display = 'inline-block';
+                    const phoneNumber = '+6281240843530';
                     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
                     window.open(whatsappUrl, '_blank');
                     document.getElementById('contactForm').reset();
+                    spinner.style.display = 'none';
                 } else {
-                    alert('Please enter a message.');
+                    alert('You gotta write something, bro.');
                 }
             }
         </script>
