@@ -26,6 +26,11 @@ body {
     width: 100px;
     object-fit: cover;
     border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.container img:hover {
+    transform: scale(1.2);
 }
 
 .profile h1 {
