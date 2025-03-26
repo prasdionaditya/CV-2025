@@ -20,6 +20,7 @@ body {
     align-items: center;
     justify-content: space-between;
     text-align: right;
+    margin-bottom: -20px;
 }
 
 .container img {
@@ -52,7 +53,8 @@ h2 {
     text-align: center;
 }
 
-.section {
+.section {;
+    margin-bottom: -40px;
     transition: transform 0.3s ease;
 }
 
@@ -115,3 +117,6 @@ h2 {
     align-self: flex-start;
 }
 
+.footer {
+    text-align: center;
+}
